@@ -1,0 +1,1 @@
+I know basics of Python, Java, HTNL and CSS

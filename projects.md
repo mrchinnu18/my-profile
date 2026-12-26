@@ -1,0 +1,1 @@
+I want to work on my own startup and I am still figuring out and studying about the idea

@@ -1,0 +1,1 @@
+my goal is to do an own startup
