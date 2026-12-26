@@ -1,1 +1,1 @@
-I want to work on my own startup and I am still figuring out and studying about the idea
+I want to work on my own startup and I am still figuring out and studying about the idea , as soon as i figerout about idea i will start doing research on that.
